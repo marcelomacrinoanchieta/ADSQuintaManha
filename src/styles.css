@@ -1,0 +1,37 @@
+:root {
+    --azul: #004a99;
+    --azul-escuro: #003366;
+    --amarelo: #ffd200;
+    --cinza: #f2f4f7;
+    --borda: #d9dee6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--cinza);
+    color: #1a1a1a;
+}
+
+.app {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 24px 16px 24px;
+}
+
+.app-header {
+    background: var(--azul);
+    color: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    border-bottom: 6px solid var(--amarelo);
+}
+
+.app-header h1 { 
+    margin: 0 0 4px; 
+    font-size: 22px; 
+} 
