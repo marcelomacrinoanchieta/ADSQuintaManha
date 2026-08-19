@@ -35,3 +35,39 @@ body {
     margin: 0 0 4px; 
     font-size: 22px; 
 } 
+
+.secao { 
+    background: #fff; 
+    border: 1px solid var(--borda);
+    border-radius: 12px; 
+    padding: 20px; 
+    margin-top: 20px; 
+}
+
+.secao h2 { 
+    margin: 0 0 4px; 
+    font-size: 18px; 
+    color: var(--azul); 
+}
+
+.btn { 
+    border: none; 
+    border-radius: 8px; 
+    padding: 8px 16px; 
+    margin: 5px;
+    cursor: pointer;
+    font-weight: 600; 
+    background: var(--azul); 
+    color: #fff; 
+}
+
+.btn.amarelo { 
+    background: var(--amarelo); 
+    color: var(--azul-escuro); 
+}
+
+.btn.contorno { 
+    background: transparent; 
+    color: var(--azul);
+    border: 2px solid var(--azul); 
+}
