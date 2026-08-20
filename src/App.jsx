@@ -2,6 +2,7 @@ import Botao from "./components/Botao";
 import Cabecalho from "./components/Cabecalho"
 import Secao from "./components/Secao";
 import Contador from "./components/Contador";
+import Relogio from "./components/Relogio";
 
 
 export default function App() { 
@@ -29,6 +30,11 @@ export default function App() {
       <Secao titulo = "2. Estado com useState"
         descricao = "Cada clique atualiza o estado e o React redesenha o número">
         <Contador inicial={0}/>
+      </Secao>
+
+      <Secao titulo ="3. Efeitos com useEffect"
+        descricao = "O relogio usa um setInterval criado dentro de um useEffect com limpeza">
+          <Relogio />
       </Secao>
     </div> 
   )

@@ -86,3 +86,10 @@ body {
     min-width: 60px;
     text-align: center;
 }
+
+.relogio {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--azul);
+    font-variant: tabular-nums;
+}
