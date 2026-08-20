@@ -1,7 +1,7 @@
 export default function Botao( { children, aoClicar, variante = 'primario' }) {
     const classe =
         variante === 'amarelo' ? 'btn amarelo'
-        : variante == 'contorno' ? 'btn contorno'
+        : variante === 'contorno' ? 'btn contorno'
         : 'btn'
 
     return (

@@ -1,6 +1,7 @@
 import Botao from "./components/Botao";
 import Cabecalho from "./components/Cabecalho"
 import Secao from "./components/Secao";
+import Contador from "./components/Contador";
 
 
 export default function App() { 
@@ -23,6 +24,11 @@ export default function App() {
         <Botao variante="amarelo" aoClicar={() => alert('Anchieta')}>Amarelo</Botao>
         <Botao variante="contorno" aoClicar={() => alert('Contorno')}>Contorno</Botao>
 
+      </Secao>
+
+      <Secao titulo = "2. Estado com useState"
+        descricao = "Cada clique atualiza o estado e o React redesenha o número">
+        <Contador inicial={0}/>
       </Secao>
     </div> 
   )
