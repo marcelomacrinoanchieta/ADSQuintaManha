@@ -1,0 +1,135 @@
+:root {
+    --azul: #004a99;
+    --azul-escuro: #003366;
+    --amarelo: #ffd200;
+    --cinza: #f2f4f7;
+    --borda: #d9dee6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--cinza);
+    color: #1a1a1a;
+}
+
+.app {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 24px 16px 24px;
+}
+
+.app-header {
+    background: var(--azul);
+    color: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    border-bottom: 6px solid var(--amarelo);
+}
+
+.app-header h1 { 
+    margin: 0 0 4px; 
+    font-size: 22px; 
+} 
+
+.secao { 
+    background: #fff; 
+    border: 1px solid var(--borda);
+    border-radius: 12px; 
+    padding: 20px; 
+    margin-top: 20px; 
+}
+
+.secao h2 { 
+    margin: 0 0 4px; 
+    font-size: 18px; 
+    color: var(--azul); 
+}
+
+.btn { 
+    border: none; 
+    border-radius: 8px; 
+    padding: 8px 16px; 
+    margin: 5px;
+    cursor: pointer;
+    font-weight: 600; 
+    background: var(--azul); 
+    color: #fff; 
+}
+
+.btn.amarelo { 
+    background: var(--amarelo); 
+    color: var(--azul-escuro); 
+}
+
+.btn.contorno { 
+    background: transparent; 
+    color: var(--azul);
+    border: 2px solid var(--azul); 
+}
+
+.linha {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.contador-valor{
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--azul);
+    min-width: 60px;
+    text-align: center;
+}
+
+.relogio {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--azul);
+    font-variant: tabular-nums;
+}
+
+.input-busca {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.input-busca:focus {
+    outline: none;
+    border-color: var(--azul);
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.card {
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.badge {
+    background: var(--amarelo);
+    color: var(--azul-escuro);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+.info-janela {
+    color: #2e7d32;
+    font-weight: 600;
+}
